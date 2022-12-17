@@ -18,7 +18,7 @@ Voici les différentes sources dont nous nous sommes inspirés au cours de ce pr
 * []()
 
 ## Methanol
-* [Methanol](https://github.com/mizosoft/methanol/)
+* [Github de Methanol](https://github.com/mizosoft/methanol/)
 * []()
 * []()
 * []()
