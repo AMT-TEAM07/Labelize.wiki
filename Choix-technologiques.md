@@ -6,5 +6,5 @@ Voici nos choix technologiques !
 
 * Nous utilisons [Methanol](https://github.com/mizosoft/methanol/) afin de rajouter certaines fonctionnalité au `HTTPClient` de java, notamment pour l'envoi de fichier en multipart. Nous avons choisi cette librairie car elle est très légère mais puissante. De plus c'est une librairie open source assez populaire ~ 200 stars sur github.
 
-* Nous reprenons les technologies utilisée lors de `PictureLabelizer`, nous vous invitons donc à consulter ce [wiki](https://github.com/AMT-TEAM07/PictureLabelizer/wiki/Choix-technologiques).
+* Nous reprenons les technologies utilisée lors du projet [PcitureLabelizer](https://github.com/AMT-TEAM07/PictureLabelizer/wiki/Choix-technologiques)
 
