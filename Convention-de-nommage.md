@@ -1,8 +1,7 @@
 Voici nos conventions de nommages :
 
 ## URI
-Nous nous sommes basé sur les bonnes pratiques REST afin de nommer nos URI correctement. 
-
+Nous nous sommes basé sur les bonnes pratiques REST afin de nommer nos URI. 
 Voici l'[article](https://restfulapi.net/resource-naming/) d'où nous avons tirés nos informations.
 
 ## PictureLabelizer
