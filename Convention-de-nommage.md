@@ -6,5 +6,5 @@ Voici l'[article](https://restfulapi.net/resource-naming/) d'o√π nous avons tir√
 
 ## PictureLabelizer
 
-Nous avons repris les conventions de nommages du projet `PictureLabelizer` que vous trouverez sur le [wiki](https://github.com/AMT-TEAM07/PictureLabelizer/wiki/Convention-de-nommage) en question.
+Nous avons repris les conventions de nommages du projet `PictureLabelizer` que vous trouverez sur le [wiki](https://github.com/AMT-TEAM07/PictureLabelizer/wiki/Convention-de-nommage).
 
