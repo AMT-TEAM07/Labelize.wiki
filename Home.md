@@ -11,5 +11,3 @@ Dans ce wiki, vous pourrez trouver les explications concernant notre méthodolog
 * [Conventions de nommage](https://github.com/AMT-TEAM07/Labelize/wiki/Convention-de-nommage)
 * [Stratégie de branches](https://github.com/AMT-TEAM07/Labelize/wiki/Strat%C3%A9gie-de-branches)
 * [Bibliographie](https://github.com/AMT-TEAM07/Labelize/wiki/Bibliographie)
-
-Si vous souhaitez d'avantages d'information, consultez le [wiki de PictureLabelizer](https://github.com/AMT-TEAM07/PictureLabelizer/wiki).
