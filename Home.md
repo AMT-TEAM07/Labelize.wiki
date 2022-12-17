@@ -2,7 +2,8 @@ Bienvenue dans le wiki de Labelize
 
 ## PictureLabelizer
 
-`Labelize` est la suite de `PictureLabelizer`, par conséquent la plupart des choix et des informations se trouvent sur le repo de [PictureLabelizer](https://github.com/AMT-TEAM07/PictureLabelizer). 
+`Labelize` est la suite de `PictureLabelizer`, par conséquent la plupart des choix et des informations se trouvent sur le repo de [PictureLabelizer](https://github.com/AMT-TEAM07/PictureLabelizer).
+
 Si vous souhaitez d'avantages d'information, consultez le [wiki de PictureLabelizer](https://github.com/AMT-TEAM07/PictureLabelizer/wiki).
 
 ## Wiki
