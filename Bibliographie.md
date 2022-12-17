@@ -16,6 +16,11 @@ Voici les différentes sources dont nous nous sommes inspirés au cours de ce pr
 * [API REST](https://www.redhat.com/fr/topics/api/what-is-a-rest-api)
 * [Contraintes REST](https://restfulapi.net/rest-architectural-constraints/)
 
+## Docker
+* [Introduction](https://docs.docker.com/get-started/overview/)
+* [Bonnes pratiques](https://docs.docker.com/develop/dev-best-practices/)
+* [Secrets](https://docs.docker.com/engine/swarm/secrets/)
+
 ## CI/CD
 * [CI/CD dans un mono repo](https://blog.logrocket.com/creating-separate-monorepo-ci-cd-pipelines-github-actions/)
 
