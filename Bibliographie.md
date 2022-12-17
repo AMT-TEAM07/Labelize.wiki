@@ -2,6 +2,6 @@ Voici les différentes sources dont nous nous sommes inspirés au cours de ce pr
 
 ## PictureLabelizer
 
-Vous trouverez toutes les sources de `PictureLabelizer` [ici](https://github.com/AMT-TEAM07/PictureLabelizer/wiki/Bibliographie/_edit)
+* [Source de PictureLabelizer](https://github.com/AMT-TEAM07/PictureLabelizer/wiki/Bibliographie/_edit)
 
 ## Spring
