@@ -15,10 +15,8 @@ Voici les différentes sources dont nous nous sommes inspirés au cours de ce pr
 * [CI/CD dans un mono repo](https://blog.logrocket.com/creating-separate-monorepo-ci-cd-pipelines-github-actions/)
 
 ## Requêtes HTTP en java
-* []()
+* [Exemples de requêtes](https://openjdk.org/groups/net/httpclient/recipes.html)
+* [Requêtes POST](https://www.baeldung.com/java-httpclient-post)
 
 ## Methanol
 * [Github de Methanol](https://github.com/mizosoft/methanol/)
-* []()
-* []()
-* []()
