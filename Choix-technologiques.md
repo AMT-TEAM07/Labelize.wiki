@@ -1,6 +1,8 @@
 # Voici nos choix technologiques !
 
-Puisque ce projet reprend [PictureLabelizer](https://github.com/AMT-TEAM07/PictureLabelizer), nous avons gardé la plupart des technologies. Nous vous invitons donc à consulter le [wiki de PictureLabelizer](https://github.com/AMT-TEAM07/PictureLabelizer/wiki/Choix-technologiques).
+Puisque ce projet reprend [PictureLabelizer](https://github.com/AMT-TEAM07/PictureLabelizer), nous avons gardé la plupart des technologies. 
+
+Nous vous invitons donc à consulter le [wiki de PictureLabelizer](https://github.com/AMT-TEAM07/PictureLabelizer/wiki/Choix-technologiques).
 
 ## Concernant les nouvelles technologies:
 
