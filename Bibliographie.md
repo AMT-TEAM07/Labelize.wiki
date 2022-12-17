@@ -7,11 +7,14 @@ Voici les différentes sources dont nous nous sommes inspirés au cours de ce pr
 ## Spring
 
 * [Utilisation de Spring](https://spring.io/guides/tutorials/rest/)
+* [Bonnes pratiques](https://medium.com/learnwithnk/best-practices-in-spring-boot-project-structure-layers-of-microservice-versioning-in-api-cadf62bd3459)
 * [Nommage des resources](https://restfulapi.net/resource-naming/)
 * [Requêtes multiparts](https://www.baeldung.com/sprint-boot-multipart-requests)
 
-## API REST
-* [Qu'est-ce qu'une API REST](https://www.redhat.com/fr/topics/api/what-is-a-rest-api)
+## API
+* [Définition](https://www.redhat.com/fr/topics/api/what-are-application-programming-interfaces)
+* [API REST](https://www.redhat.com/fr/topics/api/what-is-a-rest-api)
+* [Contraintes REST](https://restfulapi.net/rest-architectural-constraints/)
 
 ## CI/CD
 * [CI/CD dans un mono repo](https://blog.logrocket.com/creating-separate-monorepo-ci-cd-pipelines-github-actions/)
