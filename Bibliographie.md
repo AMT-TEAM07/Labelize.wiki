@@ -16,7 +16,9 @@ Voici les différentes sources dont nous nous sommes inspirés au cours de ce pr
 
 ## Requêtes HTTP en java
 * []()
-* []()
+
+## Methanol
+* [Methanol](https://github.com/mizosoft/methanol/)
 * []()
 * []()
 * []()
