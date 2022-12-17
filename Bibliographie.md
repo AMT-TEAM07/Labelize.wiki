@@ -6,10 +6,15 @@ Voici les différentes sources dont nous nous sommes inspirés au cours de ce pr
 
 ## Spring
 
-* []()
-* []()
-* []()
-* []()
+* [Utilisation de Spring](https://spring.io/guides/tutorials/rest/)
+* [Nommage des resources](https://restfulapi.net/resource-naming/)
+* [Requêtes multiparts](https://www.baeldung.com/sprint-boot-multipart-requests)
+
+## CI/CD
+
+* [CI/CD dans un mono repo](https://blog.logrocket.com/creating-separate-monorepo-ci-cd-pipelines-github-actions/)
+
+## Requêtes HTTP en java
 * []()
 * []()
 * []()
