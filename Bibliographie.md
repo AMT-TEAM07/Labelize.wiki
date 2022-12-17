@@ -10,8 +10,10 @@ Voici les différentes sources dont nous nous sommes inspirés au cours de ce pr
 * [Nommage des resources](https://restfulapi.net/resource-naming/)
 * [Requêtes multiparts](https://www.baeldung.com/sprint-boot-multipart-requests)
 
-## CI/CD
+## API REST
+* [Qu'est-ce qu'une API REST](https://www.redhat.com/fr/topics/api/what-is-a-rest-api)
 
+## CI/CD
 * [CI/CD dans un mono repo](https://blog.logrocket.com/creating-separate-monorepo-ci-cd-pipelines-github-actions/)
 
 ## Requêtes HTTP en java
